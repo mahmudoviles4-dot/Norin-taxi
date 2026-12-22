@@ -1,0 +1,6 @@
+{
+  "name": "Uzbekistan Cars 3D",
+  "description": "Drive 13 iconic Uzbek cars across a Tashkent-inspired open world featuring Chorsu Bazaar, residential mahallas, gas stations, traffic, realistic interiors, engine audio, and mobile controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
